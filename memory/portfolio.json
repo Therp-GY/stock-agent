@@ -1,0 +1,114 @@
+{
+  "holdings": [
+    {
+      "id": "h-001",
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "buy_date": "2026-04-10",
+      "cost": 175.00,
+      "shares": 5,
+      "total_cost": 875.00,
+      "reason": "用户记录",
+      "created_at": "2026-04-10T12:00:00"
+    },
+    {
+      "id": "h-002",
+      "symbol": "PDD",
+      "name": "PDD Holdings Inc.",
+      "buy_date": "2026-04-10",
+      "cost": 99.80,
+      "shares": 8,
+      "total_cost": 798.40,
+      "reason": "长期持有：强大现金流、挣钱能力、管理层优秀",
+      "created_at": "2026-04-10T12:00:00"
+    },
+    {
+      "id": "h-003",
+      "symbol": "IREN",
+      "name": "Iris Energy Limited",
+      "buy_date": "2026-04-10",
+      "cost": 46.02,
+      "shares": 44,
+      "total_cost": 2024.80,
+      "reason": "整合持仓：原3笔买入（1股@$34.90，24股@$45.15，19股@$47.70）",
+      "created_at": "2026-04-10T12:00:00"
+    },
+    {
+      "id": "h-004",
+      "symbol": "TCOM",
+      "name": "Trip.com Group (携程)",
+      "buy_date": "2026-04-10",
+      "cost": 49.57,
+      "shares": 1,
+      "total_cost": 49.57,
+      "reason": "用户记录",
+      "created_at": "2026-04-10T12:00:00"
+    },
+    {
+      "id": "h-005",
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "buy_date": "2026-04-10",
+      "cost": 387.75,
+      "shares": 8,
+      "total_cost": 3102.00,
+      "reason": "整合持仓：原2笔买入（4股@$374，4股@$401.50）",
+      "created_at": "2026-04-10T12:00:00"
+    },
+  ],
+  "total_capital": 10018.01,
+  "trades_history": [
+    {
+      "id": "t-001",
+      "type": "sell",
+      "symbol": "IREN",
+      "shares": 6,
+      "price": 39.14,
+      "date": "2026-04-10",
+      "proceeds": 234.84,
+      "cost_basis": 209.40,
+      "profit": 25.44,
+      "reason": "分批止盈，短线操作",
+      "created_at": "2026-04-10T12:00:00"
+    },
+    {
+      "id": "t-002",
+      "type": "sell",
+      "symbol": "IREN",
+      "shares": 7,
+      "price": 38.70,
+      "date": "2026-04-11",
+      "proceeds": 270.90,
+      "cost_basis": 244.30,
+      "profit": 26.60,
+      "reason": "短线止盈",
+      "created_at": "2026-04-11T12:00:00"
+    },
+    {
+      "id": "t-003",
+      "type": "sell",
+      "symbol": "NVDA",
+      "shares": 5,
+      "price": 198.40,
+      "date": "2026-04-17",
+      "proceeds": 992.00,
+      "cost_basis": 875.00,
+      "profit": 117.00,
+      "reason": "用户记录",
+      "created_at": "2026-04-17T12:00:00"
+    },
+    {
+      "id": "t-004",
+      "type": "buy",
+      "symbol": "IREN",
+      "shares": 19,
+      "price": 47.70,
+      "date": "2026-04-17",
+      "proceeds": 906.30,
+      "reason": "用户记录",
+      "created_at": "2026-04-17T12:00:00"
+    }
+  ],
+  "last_updated": "2026-04-17",
+  "cash": 3311.84
+}

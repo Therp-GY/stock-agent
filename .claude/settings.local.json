@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.google.com)",
+      "Bash(curl:*)",
+      "Skill(firecrawl-search)",
+      "WebSearch",
+      "Bash(firecrawl scrape:*)",
+      "Bash(firecrawl search:*)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); web=d.get\\('data',{}\\).get\\('web',[]\\); [print\\(f\\\\\"Title: {w.get\\('title','N/A'\\)}\\\\nSnippet: {w.get\\('description','N/A'\\)}\\\\n---\\\\\"\\) for w in web[:5]]\")",
+      "WebFetch(domain:stockanalysis.com)",
+      "WebFetch(domain:www.nasdaq.com)",
+      "WebFetch(domain:finance.yahoo.com)",
+      "WebFetch(domain:www.stockanalysis.com)",
+      "Skill(firecrawl-scrape)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git branch:*)",
+      "Bash(git remote:*)",
+      "Bash(echo \"# stock-agent\")",
+      "Bash(git push:*)"
+    ]
+  }
+}

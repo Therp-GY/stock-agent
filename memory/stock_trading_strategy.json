@@ -1,0 +1,69 @@
+---
+name: stock_trading_strategy
+description: 记录每只股票的买卖策略（入场逻辑、止损位、止盈位、持仓周期）
+type: reference
+---
+
+# 股票买卖策略模板
+
+每只持仓股票需记录以下策略：
+
+## 策略字段
+- **symbol**: 股票代码
+- **entry_reason**: 买入逻辑（为什么买？看好什么？）
+- **cost**: 成本价
+- **price_floor**: 价格底线（跌到多少坚决卖）
+- **stop_loss_trigger**: 止损触发条件（二选一，满足即卖）
+  1. **买入逻辑失效** - 原本看好它的逻辑不再成立（如：业绩不及预期、赛道逻辑改变、竞争对手超越等）
+  2. **跌出价格底线** - 跌破预设的价格底线位
+- **take_profit**: 止盈位（价格 or 目标涨幅，可选）
+- **hold_period**: 持仓周期（短线/波段/长期）
+- **max_position_pct**: 最大仓位占比
+- **notes**: 其他补充
+
+## 卖出原则（核心）
+**触发以下任一条件即卖出：**
+1. 买入逻辑失效
+2. 跌出价格底线
+
+## NVDA 交易策略
+- **symbol**: NVDA
+- **entry_reason**: AI赛道最上游，GPU垄断地位，持续盈利
+- **cost**: $175
+- **price_floor**: 不设
+- **stop_loss_trigger**: 买入逻辑失效（如：GPU需求崩塌、竞争格局逆转、AMD/客户自研芯片超越）
+- **take_profit**: 不设
+- **hold_period**: 长期
+- **max_position_pct**: 待定
+- **notes**: 原持有10股，4月17日卖出5股（@$198.40）变现，留下5股长期持有。只要GPU还在卖，不轻易下车
+
+---
+
+## PDD 交易策略
+- **symbol**: PDD
+- **entry_reason**: 强大现金流、挣钱能力、管理层优秀
+- **cost**: $99.80
+- **price_floor**: $87.30（亏损$100即止损，约-12.5%）
+- **stop_loss_trigger**: 跌出价格底线（$87.30）
+- **take_profit**: 不设
+- **hold_period**: 长期
+- **max_position_pct**: 待定
+- **notes**: 只要管理层持续优秀、现金流强劲，长期持有
+
+---
+
+## IREN 交易策略
+- **symbol**: IREN
+- **entry_reason**: AI时代对GPU云服务的需求
+- **cost**: $46.02
+- **price_floor**: $34.66（亏损约$500即止损，约-24.7%）
+- **stop_loss_trigger**: 跌出价格底线（$34.66）
+- **take_profit**: 不设
+- **hold_period**: 长期
+- **max_position_pct**: 待定
+- **notes**: 高波动股票，仓位较重（$2024约占总资金20%），需关注风险。参考资料：memory/iren_reference.md（核心优势：电费$0.033/kWh，竞品1/3；主要风险：持续稀释、融资缺口大）
+
+---
+
+## 待填充股票
+（内容待用户填写）
